@@ -1,0 +1,1 @@
+Para aportar es sencillo, lo puedes hacer via pull request o bien usando las issues y poniendo el label "aporte" aquí se van a discutir los aportes para si funcionan en nuestros controles y evaluar qué hacen, si en efecto funcionan, una vez aprobados serán agregados al wiki con sus respectivos créditos.
