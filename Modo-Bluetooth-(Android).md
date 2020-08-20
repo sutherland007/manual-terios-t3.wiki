@@ -9,4 +9,4 @@ En la parte anterior mencionamos como vincular el control a tu dispositivo, sien
 # Intercambiar modos
 Para cambiar de modo gamepad a teclado y ratón debes presionar HOME una sola vez, y el indicador 2 se encenderá junto con un cursor que aparecerá en tu pantalla si mueves el analógico izquierdo del control, los laterales L1 y R1 sirven como los botones del ratón.
 
-![https://i.ibb.co/R2h0cJz/x3mo-mode.png](x3-mouse)
+![https://i.ibb.co/R2h0cJz/x3mo-mode.png](x3-modo2)
